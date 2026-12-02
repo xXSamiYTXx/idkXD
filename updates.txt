@@ -1,4 +1,4 @@
-## Version indev-0.2.6a
+## Indev-0.2.6a
 
 - Se ha corregido un error con el debug de la GPU
 
@@ -8,7 +8,7 @@
 
 Poco a poco iremos aplicando mas parches asi! Estamos haciendo lo posible para mejorar este mod!
 
-## Version indev-0.2.5a
+## Indev-0.2.5a
 
 - Se ha corregido varios errores
 -- Uno de ellos daba imagen incorrecta a la Pantalla Game Over
@@ -27,7 +27,7 @@ Poco a poco iremos aplicando mas parches asi! Estamos haciendo lo posible para m
 -- Se ha mejorado la Pantalla de Freeplay con portadas
 -- Se ajusto la Pantalla del Modo Historia
 
-## Version indev-0.2.4a
+## Indev-0.2.4a
 
 - La primera version ya esta aqui! No contaria como una demo...
 ya que todavia faltan cosas por pulir y agregar asi que... 
