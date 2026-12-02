@@ -1,3 +1,9 @@
+## Indev-0.3.0a
+
+- TEST XDD 2
+
+@descarga https://github.com/xXSamiYTXx/idkXD/releases/latest
+
 ## Indev-0.2.9a
 
 - TEST XDD
