@@ -1,6 +1,33 @@
-============================================================================
+## Version indev-0.2.6a
 
-* Version de Lanzamiento v0.1
+- Se ha corregido un error con el debug de la GPU
+
+- Cambios Menores en el Update Logs
+
+- Se mejoro la opcion de Seleccionar Monitor y Modo de Pantalla
+
+Poco a poco iremos aplicando mas parches asi! Estamos haciendo lo posible para mejorar este mod!
+
+## Version indev-0.2.5a
+
+- Se ha corregido varios errores
+-- Uno de ellos daba imagen incorrecta a la Pantalla Game Over
+-- El Modo Ventana hacia que este en el borde izquierdo de la Pantalla
+-- Se soluciono un error en que la barra de vida no se mostraba correctamente
+-- Freeplay mostraba incorrectamente las canciones y solia juntarse una tras otra
+-- La Semana 2 era entrable sabiendo que no estaba planeada en su momento
+-- Se soluciono un Error en la cual el bloqueo de Weeks no funcionaban como deberia
+
+- Se ha agregado nuevas opciones
+-- Selector de Monitor
+-- El Tipo de Ventana
+
+- Parche de calidad de vida (Menor)
+-- Greatness Recharteado y Reworkeado (LITE)
+-- Se ha mejorado la Pantalla de Freeplay con portadas
+-- Se ajusto la Pantalla del Modo Historia
+
+## Version indev-0.2.4a
 
 - La primera version ya esta aqui! No contaria como una demo...
 ya que todavia faltan cosas por pulir y agregar asi que... 
@@ -18,6 +45,4 @@ algunas cosas hechas de esa Opcion :P
 
 Todo a su debido tiempo! Tenemos solo un programador en nuestro equipo!
 No queremos reforzarlo a trabajar mucho en lo que ya ha estado haciendo
-por vosotros en mejorar esta edicion y superar a la original -w-"
-
-============================================================================
+por vosotros en mejorar esta edicion y superar a la original -w-
