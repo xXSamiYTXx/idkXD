@@ -8,6 +8,8 @@
 
 Poco a poco iremos aplicando mas parches asi! Estamos haciendo lo posible para mejorar este mod!
 
+@descarga https://github.com/xXSamiYTXx/idkXD/releases/latest
+
 ## Indev-0.2.5a
 
 - Se ha corregido varios errores
